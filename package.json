@@ -1,0 +1,27 @@
+{
+  "name": "pi-extension-vertex-web-search",
+  "version": "1.0.0",
+  "description": "Web search extension for pi — Google Search via Vertex AI Gemini with grounding, using GCP ADC",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "scripts": {
+    "clean": "echo 'nothing to clean'",
+    "build": "echo 'nothing to build'",
+    "check": "echo 'nothing to check'"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
