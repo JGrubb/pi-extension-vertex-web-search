@@ -15,7 +15,7 @@
     ]
   },
   "dependencies": {
-    "@sinclair/typebox": "^0.34.0"
+    "typebox": "^1.0.0"
   },
   "peerDependencies": {
     "@mariozechner/pi-coding-agent": "*"

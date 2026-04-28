@@ -1,5 +1,5 @@
 import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
-import { Type } from "@sinclair/typebox";
+import { Type } from "typebox";
 import { execSync } from "node:child_process";
 
 const PROJECT = process.env.VERTEX_WEB_SEARCH_PROJECT ?? process.env.ANTHROPIC_VERTEX_PROJECT_ID ?? "";
